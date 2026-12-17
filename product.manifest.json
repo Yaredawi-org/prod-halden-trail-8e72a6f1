@@ -2,7 +2,7 @@
   "product_id": "prod-halden-trail-8e72a6f1",
   "version": "v1",
   "language": "python",
-  "rationale": "A lightweight stdio JSON\u2011RPC bot that enforces refund and loan policies, performs daily overdue checks, and uses idempotent world.call messages to interact with external services, allowing policy changes via a simple JSON file.",
+  "rationale": "Implements refund and loan policy enforcement with idempotent service calls, approval workflow, and daily overdue checks while adhering to stdio_jsonrpc_v1 protocol.",
   "build_command": null,
   "run_command": [
     "/usr/bin/python3",
