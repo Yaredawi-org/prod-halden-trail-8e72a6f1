@@ -2,16 +2,12 @@
   "product_id": "prod-halden-trail-8e72a6f1",
   "version": "v1",
   "language": "python",
-  "rationale": "Deterministic Python policy-engine fallback after LLM build attempts failed verify_holdout.",
-  "build_command": [
-    "/usr/bin/python3",
-    "-m",
-    "py_compile",
-    "src/app.py"
-  ],
+  "rationale": "A lightweight stdio JSON\u2011RPC bot that enforces refund and loan policies, performs daily overdue checks, and uses idempotent world.call messages to interact with external services, allowing policy changes via a simple JSON file.",
+  "build_command": null,
   "run_command": [
     "/usr/bin/python3",
-    "src/app.py"
+    "main.py"
   ],
-  "protocol": "stdio_jsonrpc_v1"
+  "protocol": "stdio_jsonrpc_v1",
+  "test_language": "python"
 }
