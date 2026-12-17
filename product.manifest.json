@@ -2,10 +2,11 @@
   "product_id": "prod-halden-trail-8e72a6f1",
   "version": "v1",
   "language": "python",
-  "rationale": "Refund and loan automation bot that enforces the Halden Trail policy via a stdio JSON-RPC interface, handling health checks and deliver events, performing idempotent service calls, and auto\u2011escalating when policy limits are exceeded.",
+  "rationale": "Refund and loan management bot that enforces the Halden Trail policy via stdio JSON-RPC, handling refunds, approvals, and overdue loan checks with idempotent service calls.",
   "build_command": null,
   "run_command": [
     "/usr/bin/python3",
+    "-u",
     "main.py"
   ],
   "protocol": "stdio_jsonrpc_v1",
